@@ -1,0 +1,20 @@
+{
+  "name": "acad",
+  "package": "acad-cli",
+  "version": "1.0.0",
+  "title": "مكتبة acad للغة APL",
+  "description": "مكتبة acad للغة APL. كلمات عربية للغة APL تلف حزمة acad.",
+  "entry": "acad_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "acad-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "acad"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-acad"
+}
